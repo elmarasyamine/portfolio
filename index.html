@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Amine El Marasy – Développeur web full-stack</title>
+  <meta name="description" content="Portfolio de Mohammed Amine El Marasy, développeur web full-stack à Sidi Bennour (Maroc) : projets, compétences et contact.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&amp;family=Spline+Sans+Mono:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete-ligne">
+      <a class="logo" href="#accueil">Mohammed Amine El Marasy</a>
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="bouton-icone" id="bouton-theme" type="button" aria-label="Mode sombre" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="bouton-icone burger" id="bouton-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="accueil" id="accueil" aria-labelledby="titre-accueil">
+      <div class="conteneur accueil-grille">
+        <div>
+          <h1 id="titre-accueil">Mohammed Amine El Marasy</h1>
+          <p class="metier">Développeur web full-stack</p>
+          <p class="accroche">Je conçois et développe des applications web complètes, de l'interface jusqu'au serveur.</p>
+          <div class="actions">
+            <a class="bouton bouton-principal" href="#projets">Voir mes projets</a>
+            <a class="bouton bouton-secondaire" href="#contact">Me contacter</a>
+          </div>
+        </div>
+
+        <!-- Clin d'œil à ma première application : une caisse pour café et restaurant -->
+        <div class="imprimante">
+          <div class="ticket">
+            <p class="ticket-titre">Mes projets</p>
+            <ul>
+              <li><a href="#projet-boostetude"><span>BoostEtude</span><span>5 mois</span></a></li>
+              <li><a href="#projet-hostay"><span>Hostay</span><span>3 mois</span></a></li>
+              <li><a href="#projet-demandes"><span>Demandes</span><span>2026</span></a></li>
+              <li><a href="#projet-yacool"><span>Yacool</span><span>2 mois</span></a></li>
+              <li><a href="#projet-echecs"><span>Jeu d'échecs</span><span>2025</span></a></li>
+              <li><a href="#projet-caisse"><span>Caisse café</span><span>juil. 2024</span></a></li>
+            </ul>
+            <p class="ticket-total"><span>Total</span><span>6 projets</span></p>
+            <p class="ticket-merci">Merci de votre visite</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a-propos" aria-labelledby="titre-a-propos">
+      <div class="conteneur">
+        <h2 id="titre-a-propos">À propos</h2>
+        <div class="presentation">
+          <img src="images/photo.webp" width="480" height="480" alt="Portrait de Mohammed Amine El Marasy">
+          <div>
+            <p class="texte-fort">J'ai commencé par une application de caisse en VB.net pendant un stage. Depuis, je construis des plateformes web.</p>
+            <p>En freelance chez Astral Digital, j'ai contribué au développement de BoostEtude, une plateforme éducative multi-services. Avant cela, j'ai conçu le frontend de Hostay pendant mon stage de fin d'études. Je travaille surtout avec React, Next.js, Spring Boot et FastAPI.</p>
+            <p>Je suis basé à Sidi Bennour, au Maroc, et disponible en télétravail ou en présentiel. Je parle français couramment et j'ai un niveau intermédiaire en anglais.</p>
+          </div>
+        </div>
+
+        <div class="parcours">
+          <div>
+            <h3>Expérience</h3>
+            <ol>
+              <li>
+                <h4>Développeur web freelance</h4>
+                <p>Astral Digital</p>
+                <p class="date">Juillet – novembre 2026</p>
+              </li>
+              <li>
+                <h4>Stage de fin d'études, développement web</h4>
+                <p>Astral</p>
+                <p class="date">3 mois</p>
+              </li>
+              <li>
+                <h4>Stage de fin d'études, développement web</h4>
+                <p>Eysi Agency, Marrakech</p>
+                <p class="date">Avril – mai 2025</p>
+              </li>
+              <li>
+                <h4>Stage en réseaux et développement web</h4>
+                <p>Harder Negoce Service, Agadir</p>
+                <p class="date">Juillet 2024</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3>Formation</h3>
+            <ol>
+              <li>
+                <h4>Bachelor en ingénierie des systèmes informatiques et technologie web</h4>
+                <p>École Supérieure de Technologie, Sidi Bennour</p>
+                <p class="date">2025 – 2026</p>
+              </li>
+              <li>
+                <h4>DUT en génie informatique</h4>
+                <p>École Supérieure de Technologie, Sidi Bennour</p>
+                <p class="date">2023 – 2025</p>
+              </li>
+              <li>
+                <h4>Baccalauréat en sciences physiques, mention Bien</h4>
+                <p>Lycée Sidi Bennour</p>
+                <p class="date">2022 – 2023</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <h3>Centres d'intérêt</h3>
+        <ul class="interets">
+          <li><strong>Technologie</strong> Je suis de près les avancées technologiques et l'intelligence artificielle.</li>
+          <li><strong>Sport</strong> Je pratique la natation et la musculation, pour la forme et la discipline.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-teintee" id="competences" aria-labelledby="titre-competences">
+      <div class="conteneur">
+        <h2 id="titre-competences">Compétences</h2>
+        <dl class="competences">
+          <div><dt>Langages</dt><dd>Java, PHP, C, C++, JavaScript, TypeScript, Python</dd></div>
+          <div><dt>Frameworks</dt><dd>React.js, Next.js, Spring Boot, FastAPI, Laravel, Vue.js, Angular</dd></div>
+          <div><dt>Web</dt><dd>HTML, CSS, WordPress</dd></div>
+          <div><dt>Bases de données</dt><dd>MySQL, Oracle</dd></div>
+          <div><dt>Conception</dt><dd>UML, MERISE, MVC</dd></div>
+          <div><dt>Outils</dt><dd>Git, GitHub Actions, Docker, VS Code, IntelliJ IDEA</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="projets" aria-labelledby="titre-projets">
+      <div class="conteneur">
+        <h2 id="titre-projets">Projets</h2>
+        <div class="filtres" id="filtres" role="group" aria-label="Filtrer les projets">
+          <button type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+          <button type="button" data-filtre="web" aria-pressed="false">Web</button>
+          <button type="button" data-filtre="bureau" aria-pressed="false">Bureau</button>
+          <button type="button" data-filtre="freelance" aria-pressed="false">Freelance</button>
+          <button type="button" data-filtre="stage" aria-pressed="false">Stage</button>
+        </div>
+        <!-- Les projets sont ajoutés par js/script.js -->
+        <div class="projets" id="liste-projets"></div>
+        <noscript><p>Activez JavaScript pour afficher les projets.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section-teintee" id="contact" aria-labelledby="titre-contact">
+      <div class="conteneur contact-grille">
+        <div>
+          <h2 id="titre-contact">Contact</h2>
+          <p>Un projet, un poste ou une question ? Écrivez-moi.</p>
+          <ul class="reseaux">
+            <li><a href="mailto:marasyamine@gmail.com">marasyamine@gmail.com</a></li>
+            <li hidden><a data-reseau="github" href="https://github.com/">GitHub</a></li>
+            <li hidden><a data-reseau="linkedin" href="https://www.linkedin.com/">LinkedIn</a></li>
+          </ul>
+        </div>
+        <form id="formulaire" action="mailto:marasyamine@gmail.com" method="post" enctype="text/plain">
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required aria-describedby="erreur-nom">
+            <p class="erreur" id="erreur-nom"></p>
+          </div>
+          <div class="champ">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erreur-email">
+            <p class="erreur" id="erreur-email"></p>
+          </div>
+          <div class="champ">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="erreur-message"></textarea>
+            <p class="erreur" id="erreur-message"></p>
+          </div>
+          <button class="bouton bouton-principal" type="submit">Préparer l'e-mail</button>
+          <p class="statut" id="statut" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied-ligne">
+      <p>© 2026 Mohammed Amine El Marasy</p>
+      <ul>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="mailto:marasyamine@gmail.com">E-mail</a></li>
+        <li hidden><a data-reseau="github" href="https://github.com/">GitHub</a></li>
+        <li hidden><a data-reseau="linkedin" href="https://www.linkedin.com/">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="retour-haut" id="retour-haut" href="#accueil" aria-label="Retour en haut de page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+  </a>
+</body>
+</html>
